@@ -4,6 +4,15 @@ An interactive AI planning project inspired by a Java warehouse coursework
 assignment. This Python implementation adds multi-item route planning,
 algorithm comparison and an interactive map.
 
+## Try the live demo
+[Open Warehouse Route Planner](https://warehouse-route-planner.streamlit.app)
+
+Generate a warehouse map from a seed, choose which items to pick, and compare the routes planned by Nearest-first and A*.
+
+**Quick demo:** Select **Generated from seed**, enter `95`, select all six items (**A–F**), and leave all aisles open. Click **Plan route** to see Nearest-first take **48 steps** and A* take **34 steps** — a reduction of **14 steps (29%)**.
+
+Try closing an aisle or changing the order to see how the routes change.
+
 ## Try it locally
 
 Use Python 3.12. From the project folder:
